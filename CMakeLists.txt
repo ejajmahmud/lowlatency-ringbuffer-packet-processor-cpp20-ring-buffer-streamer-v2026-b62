@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(lowlatency_ringbuffer_packet_processor_cpp20_ring_buffer_streamer_v2026_b62 CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_executable(lowlatency_ringbuffer_packet_processor_cpp20_ring_buffer_streamer_v2026_b62 src/main.cpp)
